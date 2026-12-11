@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speaking Exam Prep: Crime &amp; Punishment (2-Minute Monologue)</title>
+<style>
+  :root {
+    --primary: #1a365d;
+    --primary-mid: #2b6cb0;
+    --primary-soft: #ebf4ff;
+    --accent: #d97706;
+    --accent-soft: #fffbeb;
+    --accent-border: #fde68a;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --et-bg: #f8fafc;
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.08);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hero Header */
+  .hero {
+    background: linear-gradient(135deg, #0f294a 0%, #1e40af 100%);
+    color: #fff;
+    padding: 48px 24px 56px;
+    text-align: center;
+    position: relative;
+  }
+  .hero-inner {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.1rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .hero p {
+    margin: 0 auto;
+    max-width: 660px;
+    font-size: 1.05rem;
+    opacity: 0.92;
+  }
+  .hero-sub-et {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.92rem;
+    opacity: 0.8;
+    font-style: italic;
+  }
+
+  /* Sticky Navigation Bar */
+  .nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+  }
+  .nav-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    overflow-x: auto;
+    padding: 0 16px;
+    gap: 6px;
+  }
+  .nav-link {
+    padding: 14px 14px;
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+  }
+  .nav-link:hover {
+    color: var(--primary);
+    border-bottom-color: var(--accent);
+  }
+
+  /* Main Container */
+  .main {
+    max-width: 860px;
+    margin: -24px auto 48px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+  }
+
+  /* Cards & Sections */
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 32px;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    scroll-margin-top: 68px;
+  }
+  .step-pill {
+    display: inline-block;
+    background: var(--primary-soft);
+    color: var(--primary-mid);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+  }
+  h2 {
+    margin: 0 0 14px 0;
+    font-size: 1.45rem;
+    color: var(--primary);
+  }
+  h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+    color: var(--primary);
+  }
+
+  /* Estonian Bilingual Annotations */
+  .et-box {
+    background: var(--et-bg);
+    border-left: 3.5px solid #94a3b8;
+    padding: 10px 14px;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.92rem;
+    color: #475569;
+    margin: 14px 0;
+  }
+  .et-inline {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  /* Teacher/Colleague Overview Banner */
+  .meta-accordion {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-left: 5px solid var(--accent);
+    border-radius: 12px;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+  }
+  .meta-accordion summary {
+    padding: 16px 24px;
+    font-weight: 700;
+    color: var(--primary);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fffbeb;
+  }
+  .meta-accordion summary::-webkit-details-marker { display: none; }
+  .meta-accordion summary::after {
+    content: "Näita / Vaata +";
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: #fff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--accent-border);
+  }
+  .meta-accordion[open] summary::after {
+    content: "Peida −";
+  }
+  .meta-body {
+    padding: 20px 24px 24px;
+    border-top: 1px solid var(--accent-border);
+    font-size: 0.95rem;
+  }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .meta-item {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .meta-item h4 {
+    margin: 0 0 6px 0;
+    color: var(--primary);
+    font-size: 0.98rem;
+  }
+  .prompt-box {
+    background: #1e293b;
+    color: #f8fafc;
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 0.88rem;
+    margin-top: 10px;
+  }
+  .prompt-box strong { color: #fbbf24; }
+
+  /* 4-Step Structure Grid */
+  .framework-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+  .step-card {
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary-mid);
+    border-radius: 10px;
+    padding: 18px 20px;
+    background: #fafbfc;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .step-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+  }
+  .step-num {
+    display: inline-block;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  .starters {
+    background: #fff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    color: #334155;
+  }
+  .starters strong {
+    color: var(--accent);
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  /* Video Embed */
+  .question-highlight {
+    background: var(--primary-soft);
+    border-left: 4px solid var(--primary-mid);
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    font-weight: 600;
+    color: var(--primary);
+    font-size: 1.05rem;
+    margin: 14px 0;
+  }
+  .video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 16px 0;
+    background: #000;
+    box-shadow: var(--shadow-sm);
+  }
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border: 0;
+  }
+
+  /* Analysis Box */
+  .analysis-box {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin-top: 20px;
+  }
+  .analysis-box h3 { color: #92400e; }
+  .check-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+  .check-row input {
+    margin-top: 5px;
+    transform: scale(1.15);
+    accent-color: var(--accent);
+  }
+  .answer-key {
+    display: none;
+    background: #fff;
+    border: 1px dashed #d97706;
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-top: 14px;
+    font-size: 0.94rem;
+  }
+
+  /* Interactive Questions */
+  .question-card {
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: all 0.2s;
+  }
+  .question-card:hover {
+    border-color: var(--primary-mid);
+    background: #f8fafc;
+  }
+  .question-card.selected {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .question-card input[type="radio"] {
+    margin-top: 5px;
+    transform: scale(1.2);
+    accent-color: var(--accent);
+  }
+  .q-tag {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary-mid);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .q-text {
+    font-size: 1.04rem;
+    font-weight: 600;
+    margin: 4px 0 0 0;
+  }
+
+  /* Scratchpad & Timer */
+  .notes-area {
+    width: 100%;
+    min-height: 115px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    margin-top: 8px;
+    resize: vertical;
+  }
+  .notes-area:focus {
+    outline: none;
+    border-color: var(--primary-mid);
+    box-shadow: 0 0 0 3px rgba(43, 108, 176, 0.15);
+  }
+
+  .timer-box {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #fff;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    margin: 22px 0;
+  }
+  .timer-display {
+    font-size: 2.7rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    margin: 6px 0 12px;
+    color: #fbbf24;
+    letter-spacing: 0.03em;
+  }
+
+  /* Buttons */
+  .btn {
+    background: var(--primary-mid);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 4px;
+    transition: background 0.15s;
+  }
+  .btn:hover { background: var(--primary); }
+  .btn-accent { background: var(--accent); }
+  .btn-accent:hover { background: #b45309; }
+  .btn-outline {
+    background: transparent;
+    border: 1px solid #64748b;
+    color: #e2e8f0;
+  }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+  /* Submission Info Box */
+  .submission-box {
+    background: var(--success-bg);
+    border: 1px solid #bbf7d0;
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin-top: 22px;
+  }
+  .submission-box h3 {
+    color: var(--success);
+    margin-top: 0;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 12px 20px 32px;
+  }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.6rem; }
+    .card { padding: 22px 18px; }
+    .framework-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">B1+ / B2 English Speaking Exam Prep</div>
+      <h1>Crime &amp; Punishment: 2-Minute Monologue</h1>
+      <p>
+        A structured video-based speaking lesson with an interactive 4-step framework, model analysis, keyword planner, and speaking timer.
+        <span class="hero-sub-et">Suulise eksami ettevalmistus: 2-minutilise monoloogi ülesehitus, videonäide ja kõneülesanne</span>
+      </p>
+    </div>
+  </header>
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <a href="#intro" class="nav-link">1. Introduction</a>
+      <a href="#method" class="nav-link">2. The 4-Step Method</a>
+      <a href="#video" class="nav-link">3. Video Model &amp; Analysis</a>
+      <a href="#task" class="nav-link">4. Speaking Task &amp; Timer</a>
+      <a href="#teacher-guide" class="nav-link">Teacher Notes (Õpetajale)</a>
+    </div>
+  </nav>
+
+  <main class="main">
+
+    <!-- TEACHER / COLLEAGUE OVERVIEW (COLLAPSIBLE) -->
+    <details class="meta-accordion" id="teacher-guide">
+      <summary>Õpetajale: materjali eesmärk, sihtrühm, AI roll ja kasutusjuhend (Teacher Guide)</summary>
+      <div class="meta-body">
+        <div class="meta-grid">
+          <div class="meta-item">
+            <h4>Materjali eesmärk</h4>
+            <p style="margin:0;">Arendada gümnaasiumiõpilaste inglise keele suulist väljendusoskust riigieksamiks – täpsemalt oskust pidada loogiline ja sidus <strong>2-minutiline monoloog</strong> teemal <em>Crime &amp; Punishment</em>, kasutades universaalset 4-osalist kõnemudelit ja märksõnakava.</p>
+          </div>
+          <div class="meta-item">
+            <h4>Sihtrühm</h4>
+            <p style="margin:0;"><strong>Õppijad:</strong> B1+–B2 taseme gümnaasiumiõpilased (sh nõrgemad õppijad, kes vajavad selget struktuuri ja eestikeelseid tugiselgitusi).<br>
+            <strong>Õpetajad:</strong> Inglise keele õpetajad, kes kasutavad Moodle’it e-õppe ja e-õppe ülesannete andmiseks.</p>
+          </div>
+          <div class="meta-item">
+            <h4>Tehisaru (AI) roll</h4>
+            <p style="margin:0;">AI analüüsis YouTube’i video transkripti, mugandas kõneleja 4-osalise mudeli 2-minutilise eksamimonoloogi jaoks, koostas sarnased eksamiküsimused, kakskeelsed selgitused ning programmeeris interaktiivse SCORM 1.2 / HTML õppematerjali.</p>
+          </div>
+        </div>
+
+        <h4 style="margin:12px 0 6px; color:var(--primary);">Kasutusjuhised (Moodle’is või ilma Moodle’ita)</h4>
+        <ul style="margin:0 0 14px 0; padding-left:20px;">
+          <li><strong>Ilma Moodle’ita (GitHub Pages / brauseris):</strong> Õpilased saavad avada selle lehe otse veebilingilt, vaadata videolõiku, täita märksõnakava, kasutada taimerit ja salvestada oma 2-minutilise kõne telefoni diktofoni või arvuti helisalvestiga.</li>
+          <li><strong>Moodle’is (SCORM + Ülesanne):</strong> Laadi SCORM 1.2 pakett kursusele tegevusena <em>SCORM-pakett</em> ja lisa selle järele <em>Ülesanne (Assignment)</em>, kus on lubatud <em>Veebitekst (Online text)</em> – õpilased saavad salvestada oma kõne otse Moodle’i tekstiredaktori mikrofoni/kaamera ikooniga (jälgi, et RecordRTC piirang oleks vähemalt 120 sekundit).</li>
+        </ul>
+
+        <h4 style="margin:0 0 6px; color:var(--primary);">Materjali loomisel kasutatud viibad (Prompts)</h4>
+        <div class="prompt-box">
+          <div style="margin-bottom:8px;"><strong>1. Video analüüs ja küsimused:</strong> „Loo Moodle’i õppetund selle YouTube’i video põhjal: [URL]. Palu õpilastel vaadata videot alates 8:53 kuni 11:23, kus blogija selgitab oma vastamise struktuuri. Paku välja 3 samas stiilis B2-taseme eksamiküsimust teemal Crime and Punishment, mille hulgast õpilane saab valida ühe 2-minutilise monoloogi salvestamiseks.“</div>
+          <div style="margin-bottom:8px;"><strong>2. Interaktiivne tund ja SCORM:</strong> „Jaga tund 4 lihtsaks sammuks (1. Sissejuhatus, 2. Blogija 4-osaline meetod, 3. Videonäide koos enesekontrolli analüüsiga, 4. Kõneülesanne märksõnade kasti ja 2-minutilise taimeriga). Lisa nõrgemate õppijate toetamiseks lühikesed eestikeelsed selgitused.“</div>
+          <div><strong>3. Moodle’i juhised:</strong> „Kirjuta Moodle’i tunni kirjeldus ja esitamisülesande juhis õpilastele, selgitades, kuidas salvestada 2-minutiline kõne tekstiredaktori mikrofoni/kaamera ikooni abil, ning lisa märge, et tunnis osalenud ja juba hinde saanud õpilased ei pea tööd uuesti esitama.“</div>
+        </div>
+      </div>
+    </details>
+
+    <!-- STEP 1: INTRODUCTION -->
+    <section class="card" id="intro">
+      <span class="step-pill">Step 1 of 4 &bull; Introduction</span>
+      <h2>What Are We Practicing Today?</h2>
+      <p>
+        Today we are going to train the <strong>speaking exam part</strong> — specifically, how to give a clear, well-organized <strong>2-minute monologue speech</strong> on the topic of <strong>Crime and Punishment</strong>.
+      </p>
+      <p>
+        Many students worry that they will run out of ideas or lose their train of thought during a 2-minute monologue. To see how to do this correctly, we will look at a video where a <strong>language blogger</strong> explains his simple, practical working method that you can use every time.
+      </p>
+      <div class="et-box">
+        <strong>Sissejuhatus:</strong> Täna harjutame suulise eksami osa – täpsemalt seda, kuidas pidada sidus ja loogiline <strong>2-minutiline monoloog</strong> teemal <em>Kuritegevus ja karistus</em>. Selleks et jutt poole pealt otsa ei saaks, tutvume ühe keeleblogija töötava meetodiga, mis aitab vastust kindla plaani järgi üles ehitada.
+      </div>
+    </section>
+
+    <!-- STEP 2: THE METHOD -->
+    <section class="card" id="method">
+      <span class="step-pill">Step 2 of 4 &bull; The Working Method</span>
+      <h2>How the Blogger Structures a Monologue</h2>
+      <p>
+        The blogger explains that you do <strong>not</strong> need to memorize a script. Instead, he offers a simple <strong>4-step structure</strong> for every answer so your 2-minute speech always has a clear beginning, middle, and end:
+      </p>
+      <div class="et-box">
+        <strong>Blogija meetod:</strong> Teksti ei pea pähe õppima. Kasuta alati sama <strong>4-osalist ülesehitust</strong>, et sinu 2-minutilisel kõnel oleks selge algus, sisu ja lõpp.
+      </div>
+
+      <div class="framework-grid">
+        <div class="step-card">
+          <span class="step-num">1. Direct Answer</span>
+          <h3>Otsene vastus küsimusele</h3>
+          <p style="margin:0;">Start immediately by answering the question clearly (<em>Yes / No / It depends</em>). Do not waste time before stating your opinion.</p>
+          <div class="starters">
+            <strong>Useful Starters:</strong>
+            &bull; <em>Yes, I definitely think that...</em><br>
+            &bull; <em>To be honest, I believe that...</em><br>
+            &bull; <em>In my view, it largely depends on...</em>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <span class="step-num">2. Explain</span>
+          <h3>Selgitus ja põhjendus</h3>
+          <p style="margin:0;">Explain <strong>why</strong> you think so. Give 1–2 clear reasons and describe the result or effect so you have plenty to say for your 2-minute speech.</p>
+          <div class="starters">
+            <strong>Useful Starters:</strong>
+            &bull; <em>What I mean by this is...</em><br>
+            &bull; <em>The main reason is that...</em><br>
+            &bull; <em>On the other hand, some people argue...</em>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <span class="step-num">3. Example</span>
+          <h3>Konkreetne näide</h3>
+          <p style="margin:0;">Give a real-life example, a personal experience, or something you have seen in the news, movies, or games to prove your point.</p>
+          <div class="starters">
+            <strong>Useful Starters:</strong>
+            &bull; <em>For example, take the case of...</em><br>
+            &bull; <em>A good example of this is...</em><br>
+            &bull; <em>I remember seeing / reading...</em>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <span class="step-num">4. Conclude</span>
+          <h3>Lühike kokkuvõte</h3>
+          <p style="margin:0;">Finish your 2-minute monologue by summarizing your main idea in one clear sentence linking back to the question.</p>
+          <div class="starters">
+            <strong>Useful Starters:</strong>
+            &bull; <em>So, all things considered, I would say that...</em><br>
+            &bull; <em>That is why I strongly believe...</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 3: VIDEO EXTRACT & ANALYSIS -->
+    <section class="card" id="video">
+      <span class="step-pill">Step 3 of 4 &bull; Video Model &amp; Analysis</span>
+      <h2>Watch &amp; Analyze the Blogger's Example</h2>
+      <p>
+        Watch the video extract below (<strong>8:53–11:23</strong>). In this clip, the blogger gives an example answer to the question:
+      </p>
+      <div class="question-highlight">
+        &ldquo;Do you think that video games encourage young people to commit crimes?&rdquo;
+      </div>
+
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/gplH-yaAHcQ?start=533&end=683" title="Crime and Punishment Speaking Example" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p style="font-size:0.86rem; color:var(--muted); margin-top:6px;">
+        If the embedded player does not load, <a href="https://www.youtube.com/watch?v=gplH-yaAHcQ&t=533s" target="_blank" rel="noopener">watch the extract directly on YouTube (8:53–11:23)</a>.
+      </p>
+
+      <div class="analysis-box">
+        <h3>Analyze His Answer <span class="et-inline">(Analüüsi blogija vastust)</span></h3>
+        <p style="margin-top:0;">Listen carefully and identify each step in the blogger's answer. Tick the boxes as you hear them:</p>
+        <label class="check-row"><input type="checkbox"> <span><strong>Step 1 — Direct Answer:</strong> What is his immediate answer to the question?</span></label>
+        <label class="check-row"><input type="checkbox"> <span><strong>Step 2 — Explain:</strong> What reason does he give for why violent video games affect young people?</span></label>
+        <label class="check-row"><input type="checkbox"> <span><strong>Step 3 — Example:</strong> Which specific video game does he mention, and what happens in it?</span></label>
+        <label class="check-row"><input type="checkbox"> <span><strong>Notice:</strong> Which step did he skip at the end that <em>you</em> should include to reach a full 2 minutes?</span></label>
+
+        <button class="btn btn-accent" onclick="toggleKey()">Check Your Analysis (Kontrolli vastuseid)</button>
+        <div class="answer-key" id="answer-key">
+          <strong>How the blogger built his answer:</strong>
+          <ul style="margin:8px 0 0 0; padding-left:20px;">
+            <li><strong>1. Direct Answer:</strong> <em>"Yes, I think video games can cause young people to commit crimes."</em></li>
+            <li><strong>2. Explain:</strong> He explains that seeing violence day-to-day <strong>normalizes</strong> it and makes it seem almost acceptable in real life.</li>
+            <li><strong>3. Example:</strong> He uses the game <strong>GTA (Grand Theft Auto)</strong>, where players attack people, break into cars, and deal with gangs and drugs.</li>
+            <li><strong>4. Conclude:</strong> He stopped after the example (and reviewed his 3 steps). In <strong>your</strong> 2-minute monologue, remember to expand your explanation and finish with a clear <strong>Step 4 conclusion</strong> (<em>"So, all things considered..."</em>)!</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4: YOUR SPEAKING TASK -->
+    <section class="card" id="task">
+      <span class="step-pill">Step 4 of 4 &bull; Your Speaking Task</span>
+      <h2>Prepare &amp; Record Your 2-Minute Monologue</h2>
+      <p>
+        Now it is your turn. Choose <strong>one</strong> of the three questions below and prepare your own <strong>2-minute monologue</strong> using the blogger's 4-step structure:
+        <span class="et-inline">(Vali üks küsimus ja valmista ette oma 2-minutiline monoloog, kasutades sama 4-osalist struktuuri.)</span>
+      </p>
+
+      <label class="question-card" onclick="selectQuestion(this)">
+        <input type="radio" name="qchoice" value="1">
+        <div>
+          <div class="q-tag">Option 1 &bull; Social Media &amp; Youth Crime</div>
+          <p class="q-text">Do you think that social media encourages young people to engage in illegal behavior or cyberbullying?</p>
+        </div>
+      </label>
+
+      <label class="question-card" onclick="selectQuestion(this)">
+        <input type="radio" name="qchoice" value="2">
+        <div>
+          <div class="q-tag">Option 2 &bull; TV Shows &amp; Crime</div>
+          <p class="q-text">Do you think that violent movies and true-crime TV shows make crime seem more acceptable in real life?</p>
+        </div>
+      </label>
+
+      <label class="question-card" onclick="selectQuestion(this)">
+        <input type="radio" name="qchoice" value="3">
+        <div>
+          <div class="q-tag">Option 3 &bull; Strict Punishments vs. Deterrence</div>
+          <p class="q-text">Do you think that harsher prison sentences actually stop people from committing crimes?</p>
+        </div>
+      </label>
+
+      <h3 style="margin-top:22px;">Plan Your 4 Steps (Keywords Only) <span class="et-inline">(Kavanda märksõnad)</span></h3>
+      <p style="font-size:0.9rem; color:var(--muted); margin:0;">Write keywords only—do not write or read a full script! <span class="et-inline">(Kirjuta ainult märksõnad, ära loe teksti maha!)</span></p>
+      <textarea class="notes-area" placeholder="1. Direct Answer (otsene vastus): ...&#10;2. Explain (põhjendus ja selgitus): ...&#10;3. Example (konkreetne näide): ...&#10;4. Conclude (kokkuvõte): ..."></textarea>
+
+      <div class="timer-box">
+        <div style="font-size:0.86rem; text-transform:uppercase; letter-spacing:0.06em; color:#cbd5e1;">Practice Timer <span style="text-transform:none; opacity:0.85;">(Harjutamise taimer)</span></div>
+        <div class="timer-display" id="timer">02:00</div>
+        <div>
+          <button class="btn btn-accent" onclick="startPrep()">1-Min Prep</button>
+          <button class="btn" onclick="startSpeak()">2-Min Monologue</button>
+          <button class="btn btn-outline" onclick="resetTimer()">Reset</button>
+        </div>
+      </div>
+
+      <div class="submission-box">
+        <h3>Recording &amp; Submission Instructions <span class="et-inline" style="font-weight:400;">(Salvestamine ja esitamine)</span></h3>
+        <ul style="margin:8px 0 0 0; padding-left:20px;">
+          <li><strong>Length:</strong> Aim for <strong>2 minutes</strong> (between 1:45 and 2:15), stating which option (1, 2, or 3) you chose at the start.</li>
+          <li><strong>In Moodle:</strong> Open the <em>Speaking Submission Assignment</em>, click <strong>Add submission</strong>, and record directly using the <strong>Microphone</strong> or <strong>Camera</strong> icon in the text editor (or upload an audio/video file).</li>
+          <li><strong>Without Moodle:</strong> Record your 2-minute monologue using your phone's Voice Recorder or computer audio app and share the file with your teacher.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Speaking Exam Prep: Crime &amp; Punishment &bull; Open Educational Resource (HTML Standalone Version)
+  </footer>
+
+  <script>
+    function toggleKey() {
+      const el = document.getElementById('answer-key');
+      el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+    }
+
+    function selectQuestion(card) {
+      document.querySelectorAll('.question-card').forEach(c => c.classList.remove('selected'));
+      card.classList.add('selected');
+    }
+
+    let timerInterval = null;
+    let secondsLeft = 120;
+
+    function updateDisplay() {
+      const mins = Math.floor(secondsLeft / 60);
+      const secs = secondsLeft % 60;
+      document.getElementById('timer').textContent =
+        String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+    }
+
+    function runCountdown(duration) {
+      clearInterval(timerInterval);
+      secondsLeft = duration;
+      updateDisplay();
+      timerInterval = setInterval(() => {
+        secondsLeft--;
+        updateDisplay();
+        if (secondsLeft <= 0) {
+          clearInterval(timerInterval);
+          document.getElementById('timer').textContent = "TIME'S UP!";
+        }
+      }, 1000);
+    }
+
+    function startPrep() { runCountdown(60); }
+    function startSpeak() { runCountdown(120); }
+    function resetTimer() {
+      clearInterval(timerInterval);
+      secondsLeft = 120;
+      updateDisplay();
+    }
+  </script>
+</body>
+</html>
